@@ -1,0 +1,10 @@
+name: ara5130
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Narrative Game Design Planner — Local narrative game design planner with goals, tasks, deadlines and on-device reminders (ARA 5130, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5130:
+    main: src/main.cr
